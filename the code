@@ -1,0 +1,43 @@
+ClrHome
+Disp "SLOT MACHINE"
+Pause
+Lbl A
+ClrHome
+
+randInt(1,5)→A
+randInt(1,5)→B
+randInt(1,5)→C
+
+Disp "SPINNING..."
+Pause
+
+ClrHome
+Disp A,B,C
+Pause
+
+If A=B and B=C
+Then
+Disp "JACKPOT!"
+Pause
+End
+
+If (A=B and B≠C) or (A=C and A≠B) or (B=C and B≠A)
+Then
+Disp "SMALL WIN"
+Pause
+End
+
+If A≠B and B≠C and A≠C
+Then
+Disp "NO WIN"
+Pause
+End
+
+Disp "PLAY AGAIN?"
+Disp "1=YES 0=NO"
+Input X
+If X=1
+Goto A
+
+ClrHome
+Disp "GOODBYE"
